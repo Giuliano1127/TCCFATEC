@@ -4,7 +4,8 @@
 - Utilização de protocolo MQTT
 - Monitoramento via Node-Red Dashboard
 - Á implementar os restantes dos sensores
-
+- TCC já defendido com nota 8 dado pela banca
+  
 # Imagem da Bancada
 
 <img width="610" height="346" alt="image" src="https://github.com/user-attachments/assets/46843d6f-fa32-4867-a63c-93740532db1a" />
