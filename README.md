@@ -1,8 +1,9 @@
 # TCC-FATEC
 
-- Implementação de software em microcontrolador ESP32 para acionamento em monitoramento de temperatura
+- Implementação de software em microcontrolador ESP32 para acionamento em monitoramento de temperatura em sistemas de elevação de carga
 - Utilização de protocolo MQTT
 - Monitoramento via Node-Red Dashboard
+- Á implementar os restantes dos sensores
 
 # Imagem da Bancada
 
